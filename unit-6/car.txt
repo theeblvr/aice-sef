@@ -1,1 +1,2 @@
-This file should describe both electric and solar-powered cars.
+Solar-powered cars use energy from sunlight, which is captured by solar panels
+and converted into electricity to power the vehicle.
