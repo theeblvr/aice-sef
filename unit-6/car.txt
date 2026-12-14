@@ -1,2 +1,7 @@
+
 Electric cars are vehicles that run on electricity stored in rechargeable batteries,
 producing little to no emissions while driving.
+
+Solar-powered cars use energy from sunlight, which is captured by solar panels
+and converted into electricity to power the vehicle.
+
