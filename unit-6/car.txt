@@ -1,1 +1,2 @@
-This file should describe both electric and solar-powered cars.
+Electric cars are vehicles that run on electricity stored in rechargeable batteries,
+producing little to no emissions while driving.
